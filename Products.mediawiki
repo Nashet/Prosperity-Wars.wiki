@@ -1,0 +1,35 @@
+=Food= 
+==Fish==
+==Grain==
+==Cattle==
+==Fruit==
+=Fuel=
+==Oil==
+==Wood==
+==Coal ==
+=Military=
+==Cold Arms==
+==Ammunition==
+==Firearms==
+==Artillery==
+==Tanks==
+==Airplanes==
+=Rest=
+==Resources==
+===Gold===
+===MetallOre===
+===Cotton===
+===Stone===
+===Rubber===
+===Tobacco===
+==Manufacture==
+===Lumber===
+===Furniture===
+===Metal===
+===Clothes===
+===Cement===
+===Liquor===
+===Machinery===
+===Motor Fuel===
+===Cars===      
+===Electronics=== 
