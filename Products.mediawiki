@@ -1,12 +1,19 @@
-=Food= 
-==Fish==
-==Grain==
-==Cattle==
-==Fruit==
-=Fuel=
-==Oil==
-==Wood==
-==Coal ==
+=Substitute products=
+Substitute products are kinda abstract products which could be replaced by other products. For example, clothes are made from Fibers. That mean that clothes could be made from cotton or from wool. Substitute products have qualities -  1 Oil burns as same as 1 Wood. But you can image that Oil is measured in different units like barrels vs tons.
+==Fuel==
+===Oil===
+===Wood===
+===Coal ===
+==Food== 
+===Fish===
+===Grain===
+===Cattle===
+In beginning Cattle produced by Tribesmen but they will not sell it on market. You may invent Domesticating to produce Cattle for market
+===Fruit===
+==Sugar== 
+Could be Grain or Fruit
+==Fibers== 
+Could be Cattle or Cotton
 =Military=
 ==Cold Arms==
 ==Ammunition==
@@ -17,7 +24,8 @@
 =Rest=
 ==Resources==
 ===Gold===
-===MetallOre===
+Gold can't be traded on market, instead Gold automatically converts into money
+===Metal ore===
 ===Cotton===
 ===Stone===
 ===Rubber===
@@ -28,6 +36,7 @@
 ===Metal===
 ===Clothes===
 ===Cement===
+Used for some factory expansion
 ===Liquor===
 ===Machinery===
 ===Motor Fuel===
