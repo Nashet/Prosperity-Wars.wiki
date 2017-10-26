@@ -2,6 +2,7 @@ Concepts
 * [[Products]]
 * [[Prices]]
 * [[Warfare]]
+* [[Gaining independence]]
 
 Links
 * [http://nashet.github.io/EconomicSimulation/WEBGL/index.html Early browser demo]
