@@ -1,6 +1,6 @@
 =Proletarian dictatorship=
-Capitalists & Aristocrats loose all their properties.
+Capitalists, Aristocrats and Artisans loose all their properties.
 No inner market allowed, instead all producers send their products to common government storage.
-Than consumers takes products from common storage in next order: first - bureaucrats, than soldiers, workers, farmers, artisans. Tribesmen will feed themselves. Capitalists & Aristocrats gains nothing and starve to death (and transfer to other population types).
+Than consumers takes products from common storage in next order: first - bureaucrats, than soldiers, workers, farmers. Tribesmen will feed themselves. Capitalists, Aristocrats and Artisans gains nothing and starve to death (and transfer to other population types).
 
 Government can sell excess products or buy needed in common market. 
