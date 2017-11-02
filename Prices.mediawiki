@@ -1,5 +1,5 @@
 =Economic equilibrium=
-Prices in game aren't fixed, instead prices are recalculated each tick to simulate free market prices. Price recalculated according to https://en.wikipedia.org/wiki/Economic_equilibrium, basing on Demand and Supply. Specifically, price goes up if Demand/Supply relation >= 1, price goes down if Demand/Supply relation <= 0.75 (see [[Prices#notes|Notes]]). There is no that annoying price x5 price limit like in Victoria 2 game, but there are technical limits 0.001 and 999.
+Prices in game aren't fixed, instead prices are recalculated each tick to simulate free market prices. Price recalculated according to https://en.wikipedia.org/wiki/Economic_equilibrium, basing on Demand and Supply. Specifically, price goes up if Demand/Supply relation >= 0.95, price goes down if Demand/Supply relation <= 0.8 (see [[Prices#notes|Notes]]). There is no that annoying price x5 price limit like in Victoria 2 game, but there are technical limits 0.001 and 999.
 
 =Demand=
 Demand calculated as amount of consumption of that product per last tick. 
@@ -7,7 +7,7 @@ Demand calculated as amount of consumption of that product per last tick.
 Supply calculated as amount product sent to market last tick.
 
 =Notes=
-Implementation would be more realistic if price would go up then Demand/Supply relation > 1 and go down when Demand/Supply relation < 1 but it's currently impossible due to technical limitations.
+Implementation would be more realistic if price would go up then Demand/Supply relation > 1 and go down when Demand/Supply relation < 1 but I use 0.95 and 0.8 coefficients to help economy be more stable (by bigger overproducing).
 
 Note that when price goes up it stimulates agents to produce more of that product and consume less of that product (agents consume cheap products first, allowing bigger consumption). When price goes down it stimulates agent to produce less of that product (less profitable) and consume more of that product. By this could be achieved 
 
