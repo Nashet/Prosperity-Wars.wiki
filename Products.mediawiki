@@ -15,30 +15,31 @@ Could be Grain or Fruit
 ==Fibers== 
 Could be Cattle or Cotton
 =Military=
+Those products give bonuses for armies 
 ==Cold Arms==
 ==Ammunition==
 ==Firearms==
 ==Artillery==
 ==Tanks==
 ==Airplanes==
-=Rest=
-==Resources==
-===Gold===
+==Motor Fuel==
+==Cars==      
+=Industrial=
+==Gold==
 Gold can't be traded on market, instead Gold automatically converts into money
-===Metal ore===
-===Cotton===
-===Stone===
-===Rubber===
-===Tobacco===
-==Manufacture==
-===Lumber===
-===Furniture===
-===Metal===
-===Clothes===
-===Cement===
+==Metal ore==
+==Stone==
+Represent stone, lime, sulfur
+==Rubber==
+==Lumber==
+==Metal==
+==Cement==
+==Machinery==
 Used for some factory expansion
-===Liquor===
-===Machinery===
-===Motor Fuel===
-===Cars===      
-===Electronics=== 
+=Consumer products =
+==Cotton==
+==Tobacco==
+==Furniture==
+==Clothes==
+==Liquor==
+==Electronics==
