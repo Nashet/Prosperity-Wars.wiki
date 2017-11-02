@@ -35,7 +35,7 @@ Cement factory
 
 Distillery
 
-Smithery
+Smithery (produce Cold Arms)
 
 Ammunition factory
 
@@ -54,3 +54,7 @@ Tank factory
 Airplane factory
 
 Electronics factory
+=Proposed=
+Plastic factory
+
+Uranium factory (produce bombs)
