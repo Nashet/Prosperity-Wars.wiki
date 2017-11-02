@@ -1,0 +1,18 @@
+=Implemented=
+Tribesmen
+
+Aristocrats
+
+Farmers
+
+Artisans
+
+Soldiers
+
+Workers
+
+Capitalists
+=Planned=
+Clerics
+Bureaucrats
+maybe slaves
