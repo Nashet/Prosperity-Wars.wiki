@@ -1,5 +1,5 @@
 =Economic equilibrium=
-Prices in game aren't fixed, instead prices are recalculated each tick to simulate free market prices. Price recalculated according to https://en.wikipedia.org/wiki/Economic_equilibrium, basing on Demand and Supply. Specifically, price goes up if Demand/Supply relation = 1, price goes down if Demand/Supply relation <= 0.75. There is no that annoying price x5 price limit like in Victoria 2 game, but there are technical limits 0.001 and 999.
+Prices in game aren't fixed, instead prices are recalculated each tick to simulate free market prices. Price recalculated according to https://en.wikipedia.org/wiki/Economic_equilibrium, basing on Demand and Supply. Specifically, price goes up if Demand/Supply relation >= 1, price goes down if Demand/Supply relation <= 0.75. There is no that annoying price x5 price limit like in Victoria 2 game, but there are technical limits 0.001 and 999.
 
 =Demand=
 Demand calculated as amount of consumption of that product per last tick. 
