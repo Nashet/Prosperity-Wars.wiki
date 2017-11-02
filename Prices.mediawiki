@@ -4,7 +4,7 @@ Prices in game aren't fixed, instead prices are recalculated each tick to simula
 =Demand=
 Demand calculated as amount of buying that product last tick. 
 =Supply=
-Supply calculated as amount product sent to market last tick.
+Supply calculated as amount of product sent to market last tick.
 
 =Notes=
 Implementation would be more realistic if price would go up then Demand/Supply relation > 1 and go down when Demand/Supply relation < 1 but I use 0.95 and 0.8 coefficients to help economy be more stable (by bigger overproducing).
