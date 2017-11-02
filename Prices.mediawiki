@@ -9,7 +9,7 @@ Supply calculated as amount product sent to market last tick.
 =Notes=
 Implementation would be more realistic if price would go up then Demand/Supply relation > 1 and go down when Demand/Supply relation < 1 but I use 0.95 and 0.8 coefficients to help economy be more stable (by bigger overproducing).
 
-Note that when price goes up it stimulates agents to produce more of that product and consume less of that product (agents consume cheap products first, allowing bigger consumption). When price goes down it stimulates agent to produce less of that product (less profitable) and consume more of that product. By this could be achieved 
+Note that when price goes up it stimulates agents to produce more of that product and consume less of that product (agents consume cheap products first, allowing bigger consumption). When price goes down it stimulates agent to produce less of that product (less profitable) and consume more of that product. By this could be achieved more efficient satisfaction of society's needs.
 
 Non-market consumption and production does not influence prices (for example, tribesmen don't sell their Cattle, but eat it themself).
 
