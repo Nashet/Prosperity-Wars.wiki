@@ -1,0 +1,56 @@
+=Resources=
+Forestry
+
+Gold pit
+
+Metal pit
+
+Coal pit
+
+Cotton farm
+
+Quarry (produces Stone)
+
+Orchard
+
+Fishery
+
+Tobacco farm
+
+Oil rig
+
+Rubber plantation
+=Rest=
+Barnyard
+
+Furniture factory
+
+Sawmill
+
+Metal smelter
+
+Weaver factory
+
+Cement factory
+
+Distillery
+
+Smithery
+
+Ammunition factory
+
+Firearms factory
+
+Artillery factory
+
+Oil refinery
+
+Machinery factory
+
+Car factory
+
+Tank factory
+
+Airplane factory
+
+Electronics factory
