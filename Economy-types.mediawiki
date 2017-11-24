@@ -1,0 +1,48 @@
+=Planned economy=
+Capitalists, Aristocrats and Artisans loose all their properties.
+No inner market allowed, instead all producers send their products to common government storage.
+Than consumers takes products from common storage in next order: first - bureaucrats, than factories, than soldiers, workers, farmers. Tribesmen will feed themselves (yet government oppress them with taxes, forcing Tribesmen to become "working class"). Capitalists, Aristocrats and Artisans gains nothing and starve to death (and transfer to other population types).
+
+Government can sell excess products or buy needed in common market. 
+
+Since there is no salaries in that type of economics factories would hire people in order of factory priority. Military factories have highest priority, then industrial, then rest (priority could be changed in UI). Planned economy in game based on something like historical [https://en.wikipedia.org/wiki/War_communism War communism]
+=Natural economy=
+Market plays minimal role, salary paid in natural products. Poor strata pays corvee. Not implemented yet.
+=State capitalism=
+Government can build and manage enterprises, but free market and capitalists are functional. Tax limit is not less than 20%.
+=Limited interventionism=
+Government can intervene in enterprise management but can't build and nationalize enterprises.
+=Laissez faire=
+Government can't manage enterprises. Tax limit is not more than 50%.
+=Production bonuses=
+new Modifier(Invention.SteamPowerInvented, 0.25f),
+
+new Modifier(Invention.CombustionEngineInvented, 0.25f),
+
+new Modifier(Economy.isStateCapitlism,  0.10f),
+
+new Modifier(Economy.isInterventionism,  0.30f),
+
+new Modifier(Economy.isLF, 0.50f),
+
+new Modifier(Economy.isPlanned, -0.10f),
+
+modifierInventedMiningAndIsShaft =0.5,
+
+modifierHasResourceInProvince 0.2,
+
+modifierLevelBonus 0.01 for each level,
+
+modifierBelongsToCountry -0.2,
+
+modifierIsSubsidised -0.1,
+
+("Capital of Polis", 0.50f),
+
+(Mod.recentlyConquered),  -0.20f),
+
+new Modifier(Government.isTribal,  -1.0f),
+
+new Modifier(Government.isDespotism, -0.30f) 
+
+For example, if economy is Laissez Faire and Steam Power Invented than production bonus will be 75% to basic production
