@@ -8,10 +8,10 @@ Government can sell excess products or buy needed in common market.
 
 Since there is no salaries in that type of economics factories would hire people in order of factory priority. Military factories have highest priority, then industrial, then rest (priority could be changed in UI).
 =Natural economy=
-Market plays minimal role, salary payed in natural products. Poor strata pays corvee.
+Market plays minimal role, salary paid in natural products. Poor strata pays corvee.
 =State capitalism=
-Government can build and manage enterprises, but free market and capitalists are functional
+Government can build and manage enterprises, but free market and capitalists are functional. Tax limit is not less than 20%.
 =Limited interventionism=
 Government can intervene in enterprise management but can't build and nationalize enterprises.
 =Laissez faire=
-Government can't manage enterprises. Taxes are limited.
+Government can't manage enterprises. Tax limit is not more than 50%.
