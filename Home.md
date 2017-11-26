@@ -1,3 +1,9 @@
+# Economic simulation
+
+## Demo
+[There is very early browser demo of this game](http://nashet.github.io/EconomicSimulation/WEBGL/index.html) (6MB download, some mobile devices are not supported)
+And there is standalone windows version in [releases](https://github.com/Nashet/EconomicSimulation/releases), which runs faster and has bigger map
+
 ## Description
 Several years ago I made [Economy analyzer for PDS's Victoria 2 game](https://github.com/aekrylov/vic2_economy_analyzer) (currently updating by @aekrylov)
 
@@ -10,8 +16,9 @@ So, main principles of that simulation are:
 * factories have specific owner like government or population unit
 * capitalists can take loans form national bank for business expansion 
 * governments can put extra money in bank
+* governments can compete by wars
 
-## What it has now (v0.15.0)
+## What it has now (v0.16.0)
  - provinces and countries
  - Movements and Rebellions
  - factories and national banks
@@ -22,9 +29,10 @@ So, main principles of that simulation are:
  - basic reforms (population can vote for reforms)
  - population demotion\promotion to other classes
  - migration\immigration\assimilation
- - political\culture\core map mode
+ - political\culture\core\resorce map mode
  - basic diplomacy (only relations for now)
- - substitute products - https://github.com/Nashet/EconomicSimulation/wiki/Products
+ - [substitute products](https://github.com/Nashet/EconomicSimulation/wiki/Products)
+ - [planned economy!](https://github.com/Nashet/EconomicSimulation/wiki/Economy-types#Planned_economy)
  - [![Bugs](https://badge.waffle.io/Nashet/EconomicSimulation.svg?columns=all)](https://waffle.io/Nashet/EconomicSimulation) 
 
 Map is generated randomly, you play as some country yet there is no much gameplay for now. You can try to growth economy or conquer the world.           
