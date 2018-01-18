@@ -1,5 +1,6 @@
 =Government=
 =Economy=
+[[Economy types]]
 =Serfdom=
 =Minimal Wage=
 =Unemployment Subsidies=
