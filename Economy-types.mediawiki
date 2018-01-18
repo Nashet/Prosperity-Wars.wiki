@@ -13,7 +13,13 @@ Government can build and manage enterprises, but free market and capitalists are
 =Limited interventionism=
 Government can intervene in enterprise management but can't build and nationalize enterprises.
 =Laissez faire=
-Government can't manage enterprises. Tax limit is not more than 50%.
+Requires Individual Rights invented
+
+Features:
+*Can't have taxes higher than 50%
+*Can't subsidize factories
+*Gives production 50% bonus
+*Can't build/destroy or manage any enterprises
 =Production bonuses=
 new Modifier(Invention.SteamPowerInvented, 0.25f),
 
