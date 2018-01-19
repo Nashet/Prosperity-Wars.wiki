@@ -21,6 +21,8 @@ Features:
 *Gives production 50% bonus
 *Can't build/destroy or manage any enterprises
 =Production bonuses=
+(Actual fo v0.16.0)
+
 new Modifier(Invention.SteamPowerInvented, 0.25f),
 
 new Modifier(Invention.CombustionEngineInvented, 0.25f),
