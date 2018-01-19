@@ -1,12 +1,12 @@
 
 # Introduction
-Warfare in game consist of series of battles. A country (or rebels) makes order whom to attack, battle happens after that turn.
-Each battle is defensive for one side and offensive for other side. Loser lose all his army involved in battle. While winner lose men in proportion to loser's strength. Winner achieve his goal - for country it is province annexation, for rebels - desired reform enacted (or separatism).
+Warfare in game consist of series of battles. A country (or rebels) makes order whom to attack, battle happens after that turn.  Attacked country automatically re-mobilizes army.
+Each battle is defensive for one side and offensive for other side. Loser lose all his army involved in battle, while winner lose men in proportion to loser's strength. Winner achieve his goal - for country it is province annexation, for rebels - desired reform enacted (or separatism).
 Currently, there is no peace treats in game. Countries can attack each other at will. 
 
 # Armies strength
 
-Default strength of Aristocrat fighters is 4, Tribesmen and Soldiers is 2, Farmers and Workers is 1. Army size depends on population's loyalty. Attacked country automatically re-mobilizes army. 
+Default strength of Aristocrat fighters is 4, Tribesmen and Soldiers is 2, Farmers and Workers is 1. Army size depends on population's loyalty. 
 Also there are strength modifiers, such as "Is in defense" giving 50% to defensive side. Moral modifier rises with average morale of army. Morale rises if you have [[Products#Food]] to feed army. "Luck" is random modifier. "Horses" modifier applied if country invented Domestication and bought some Cattle. Other modifiers shows up when country invent and buy corresponding product. Note, that "Tanks" modifier wouldn't work if you have tanks but no [[Products#Motor_Fuel]] or no Ammunition.
 
 # Modifiers list
