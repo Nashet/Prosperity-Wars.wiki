@@ -23,6 +23,7 @@ Those products give bonuses for armies
 ==Tanks==
 ==Airplanes==
 ==Motor Fuel==
+Produced from [[Oil]] on refinery factory, used to feed engines of civilians and army.
 ==Cars==      
 =Industrial=
 ==Gold==
