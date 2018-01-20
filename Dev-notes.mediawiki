@@ -1,0 +1,14 @@
+=Income sources for Agents=
+Farmers: grain sells + unemployment subsidies on overpopulation(?)
+
+Aristocrats: resource enterprises income + farmers dues + pillaging(*) + bank interest(*)
+
+Workers: salary + unemployment subsidies 
+
+Capitalists: enterprises income + bank interest(*)
+
+Soldiers: only government salary
+
+Artisans: own production sells
+
+Tribesmen: don't trade, live natural economy herding [[Products#Cattle|Cattle]]
