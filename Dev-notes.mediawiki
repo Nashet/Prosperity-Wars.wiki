@@ -12,3 +12,4 @@ Soldiers: only government salary
 Artisans: own production sells
 
 Tribesmen: don't trade, live natural economy herding [[Products#Cattle|Cattle]]
+* - not implemented
