@@ -1,4 +1,5 @@
 Concepts
+* [[Population types]]
 * [[Products]]
 * [[Prices]]
 * [[Warfare]]
