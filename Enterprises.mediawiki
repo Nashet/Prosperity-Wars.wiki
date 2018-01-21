@@ -1,4 +1,6 @@
-=Resources=
+=Description=
+=Types=
+==Resource gathering enterprises==
 Forestry
 
 Gold pit
@@ -20,7 +22,7 @@ Tobacco farm
 Oil rig
 
 Rubber plantation
-=Rest=
+==Processing enterprises==
 Barnyard
 
 Furniture factory
@@ -54,7 +56,9 @@ Tank factory
 Airplane factory
 
 Electronics factory
-=Proposed=
+==Proposed==
+Synthetic motor fuel factory
+
 Plastic factory
 
 Uranium factory (produces bombs)
