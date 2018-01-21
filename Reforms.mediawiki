@@ -1,4 +1,5 @@
 =Government=
+==Tribal Democracy==
 =Economy=
 [[Economy types]]
 =Serfdom=
