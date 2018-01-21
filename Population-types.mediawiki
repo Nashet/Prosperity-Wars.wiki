@@ -1,36 +1,23 @@
 =Implemented=
-Tribesmen
-
-Aristocrats
-
-Farmers
-
-Artisans
-
-Soldiers
-
-Workers
-
-Capitalists
+==Tribesmen==
+Tribesmen are wild creatures living natural economy herding [[Products#Cattle|Cattle]]. Money income- non, they don't trade paying taxes with Cattle
+==Aristocrats==
+Money income: resource enterprises income + farmers dues + pillaging(*) + bank interest(*) + loans
+==Farmers==
+Produce grain. Money income: grain sells + unemployment subsidies on overpopulation(?)
+==Artisans==
+Money income: own production sells
+==Soldiers==
+Money income: only government salary
+==Workers==
+Money income: salary + unemployment subsidies 
+==Capitalists==
+enterprises income + bank interest(*) + loans
 =Planned=
 Clerics
 
 Bureaucrats
 
 maybe slaves
-=Income sources for Agents=
-Farmers: grain sells + unemployment subsidies on overpopulation(?)
-
-Aristocrats: resource enterprises income + farmers dues + pillaging(*) + bank interest(*)
-
-Workers: salary + unemployment subsidies
-
-Capitalists: enterprises income + bank interest(*)
-
-Soldiers: only government salary
-
-Artisans: own production sells
-
-Tribesmen: don't trade, live natural economy herding Cattle
 
 *- not implemented
