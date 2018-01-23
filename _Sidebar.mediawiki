@@ -10,3 +10,4 @@ Links
 * [http://nashet.github.io/EconomicSimulation/WEBGL/index.html Early browser demo]
 * [https://github.com/Nashet/EconomicSimulation Github]
 * [https://waffle.io/Nashet/EconomicSimulation Issue tracker]
+* [https://www.patreon.com/economicsimulation Support on Patreon]
