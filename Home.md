@@ -1,8 +1,11 @@
 # Economic simulation
 
 ## Demo
-[There is very early browser demo of this game](http://nashet.github.io/EconomicSimulation/WEBGL/index.html) (6MB download, some mobile devices are not supported)
-And there is standalone windows version in [releases](https://github.com/Nashet/EconomicSimulation/releases), which runs faster and has bigger map
+[Project now has patreon page](https://www.patreon.com/economicsimulation) where you can help contributing in this project
+
+[There is early browser demo of this game](http://nashet.github.io/EconomicSimulation/WEBGL/index.html) (6MB download, some devices are not supported)
+
+And there is standalone windows version in [releases](https://github.com/Nashet/EconomicSimulation/releases), which runs faster
 
 ## Description
 Several years ago I made [Economy analyzer for PDS's Victoria 2 game](https://github.com/aekrylov/vic2_economy_analyzer) (currently updating by @aekrylov)
@@ -19,11 +22,11 @@ So, main principles of that simulation are:
 * governments can compete by wars
 
 ## What it has now (v0.16.0)
- - provinces and countries
+ - provinces and countries (generated randomly)
  - Movements and Rebellions
  - factories and national banks
  - population agents (Aristocrats, Capitalists, Farmers, Soldiers, Workers, Tribesmen, Artisans)
- - basic production\trade\consumption
+ - basic production\free market trade\consumption
  - basic warfare
  - basic inventions
  - basic reforms (population can vote for reforms)
