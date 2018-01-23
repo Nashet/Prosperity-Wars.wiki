@@ -1,11 +1,3 @@
-Concepts
-* [[Population types]]
-* [[Products]]
-* [[Prices]]
-* [[Warfare]]
-* [[Gaining independence]]
-* [[Economy types]]
-
 Links
 * [http://nashet.github.io/EconomicSimulation/WEBGL/index.html Browser demo]
 * [https://github.com/Nashet/EconomicSimulation/releases Standalone demo]
