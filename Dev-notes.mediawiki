@@ -1,3 +1,3 @@
 =Income sources for Agents=
 
-Enterprises: sold products  + gov. subsidies + credits for reopening  + remove (owner payment for opening/reopening + extra payment from owner for completing building/upgrading) 
+Enterprises: sold products  + gov. subsidies  + extra payment from owner for completing building/upgrading + owner payment for reopening (change that. Make it IInvestable?) + credits for reopening (Make it IInvestable?)
