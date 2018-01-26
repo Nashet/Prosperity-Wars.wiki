@@ -1,4 +1,8 @@
 =Description=
+Enterprise (aka Fabric) is a joint-stock company. It's shares could be owned by Country, Capitalists or Aristocrats. Share's price is determined by demand/supply balance, where supply is amount of shares owners willing to sell, and demand is amount of shares potential owners willing to buy. If DSB > 1 than price goes up by X% per turn. If DSB < 1 price goes down by X% per turn. Initial price is stock capital (sum of all investments in enterprise).
+
+Money source: sold products + gov. subsidies + extra payment from owner for completing building/upgrading + owner payment for reopening (change that. Make it IInvestable?) + credits for reopening (Make it IInvestable?)
+Could be owned 
 =Types=
 ==Resource gathering enterprises==
 Forestry
@@ -64,3 +68,4 @@ Plastic factory
 Uranium factory (produces bombs)
 
 fabric factory (produces fabrics for clothes and sails)
+Actual for 0.17.0
