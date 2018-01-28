@@ -1,4 +1,5 @@
 ==[[Population types]]==
+==[[Enterprises]]==
 ==[[Products]]==
 ==[[Prices]]==
 ==[[Warfare]]==
