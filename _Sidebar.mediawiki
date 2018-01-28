@@ -1,6 +1,5 @@
 Links
 * [https://github.com/Nashet/EconomicSimulation/wiki Wiki contents]
-* [https://github.com/Nashet/EconomicSimulation/wiki/Enterprises Enterprises]
 * [http://nashet.github.io/EconomicSimulation/WEBGL/index.html Browser demo]
 * [https://github.com/Nashet/EconomicSimulation/releases Standalone demo]
 * [https://github.com/Nashet/EconomicSimulation Github]
