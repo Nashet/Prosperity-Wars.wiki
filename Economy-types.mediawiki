@@ -11,7 +11,9 @@ Market plays minimal role, salary paid in natural products. Poor strata pays cor
 =State capitalism=
 Government can build and manage enterprises, but free market and capitalists are functional. Tax limit is not less than 20%.
 =Limited interventionism=
+Limited interventionism is intermediate economic type between state capitalism and Laissez faire. Requires Individual Rights invented.
 Government can intervene in enterprise management but can't build and nationalize enterprises.
+AI will sell enterprise shares if has 50%+ or if shares give low profit.
 =Laissez faire=
 Gives huge bonus to production, but government has to sell all enterprises.
 Requires Individual Rights invented
