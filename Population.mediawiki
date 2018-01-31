@@ -1,0 +1,42 @@
+=General=
+Population in game represented as set of separate units (aka pops) with it's own attributes such as culture, type (class, like Tribesmen or Capitalists), money amount and so on. Each pop lives his own life producing things, consuming thing, voting for desired reforms. Pops have needs - some products they need consume to survive and enjoy life. Needs splitted in three categories: life needs (pop will starve without it), everyday needs and luxury needs (luxury needs aren't limited implementing people's endless needs). Pops buy cheap products first. Pops wouldn't buy luxury products if everyday nor life needs aren't fulfilled.
+=Seeking for better life=
+Iа pop has needs fulfilling less than 30% than he start to looking for better life. It could be: emigration, migration inside country or demoting to some lower class. Or he can just starve to death. Pop select way of life basing on highest average consumption level for every option.
+If some pop fulfilled needs for more than 40% he can improve his social status, for example Tribesmen promotes to Aristocrat. But that happen only if Aristocrats have higher consumption level and job available (for employable classes).
+=Types (classes)=
+==Tribesmen==
+Tribesmen are wild creatures living natural economy herding [[Products#Cattle|Cattle]]. Money income - non, they don't trade paying taxes with Cattle. 
+Tribesmen promote to Aristocrats and demote to Workers and Soldiers.
+
+==Aristocrats==
+Money income: resource enterprises income + farmers dues + pillaging(*) + bank interest(*) + loans.
+Aristocrats can't promote any higher but demote to Farmers, Tribesmen and Soldiers.
+
+==Farmers==
+Produce grain. Money income: grain sells + unemployment subsidies on overpopulation(?).
+Farmers promote to Aristocrats and Capitalists and demote to Workers, Tribesmen and Soldiers.
+
+==Artisans==
+Money income: own production sells.
+Artisans promote to Capitalists and demote to Workers and Soldiers.
+
+==Soldiers==
+Money income: only government salary.
+Soldiers promote to Aristocrats, Artisans, Farmers and demote to Workers and Tribesmen.
+
+==Workers==
+Money income: salary + unemployment subsidies.
+Workers promote to Artisans, Farmers and demote to Soldiers and Tribesmen.
+
+==Capitalists==
+Money income: enterprises income + bank interest(*) + loans.
+Capitalists can't promote any higher but demote to Farmers, Artisans and Soldiers.
+
+==Planned==
+Clerics
+
+Bureaucrats
+
+maybe slaves
+
+*- not implemented
