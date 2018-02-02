@@ -9,7 +9,7 @@ Tribesmen are wild creatures living natural economy herding [[Products#Cattle|Ca
 Tribesmen promote to Aristocrats and demote to Workers and Soldiers.
 
 ==Aristocrats==
-Aristocrat are conservative class who invest in local resource production and exploit farmers. Their favorite government is monarchy.
+Aristocrats are conservative class who invest in local resource production and exploit farmers. Their favorite government is Monarchy. Aristocrats don't pay taxes with Monarchy government.
 Money income: resource enterprises income + farmers dues(*) + pillaging(*) + bank interest(*) + loans.
 Aristocrats can't promote any higher but demote to Farmers, Tribesmen and Soldiers.
 
