@@ -1,5 +1,29 @@
 =Government=
 ==Tribal Democracy==
+Tribesmen and Aristocrats can vote
+
+==Aristocracy==
+Only Aristocrats and Clerics can vote
+
+==Polis==
+Landed individuals allowed to vote, such as Farmers, Aristocrats, Clerics; each vote is equal
+
+==Despotism==
+Despot does what he wants
+
+==Theocracy==
+Only Clerics have power
+
+==Wealth Democracy==
+Landed individuals allowed to vote, such as Farmers, Aristocrats, etc. Rich classes has more votes (5 to 1)
+
+==Universal Democracy==
+Everyone can vote; each vote is equal", Bourgeois dictatorship", "- Only capitalists have power", 
+==Junta==
+Only military guys have power
+
+==Proletarian dictatorship==
+Proletarian Dictatorship is it. Bureaucrats rule you (for now it's worker's government since bureaucrats aren't implemented)
 =Economy=
 [[Economy types]]
 =Serfdom=
