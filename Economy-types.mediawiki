@@ -6,6 +6,8 @@ Than consumers takes products from common storage in next order: first - bureauc
 Government can sell excess products or buy needed in common market. 
 
 Since there is no salaries in that type of economics factories would hire people in order of factory priority. Military factories have highest priority, then industrial, then rest (priority could be changed in UI). Planned economy in game based on something like historical [https://en.wikipedia.org/wiki/War_communism War communism]
+
+Doesn't allows foreign investments, and can't do foreign investments itself.
 =Natural economy=
 Market plays minimal role, salary paid in natural products. Poor strata pays corvee. Not implemented yet.
 
