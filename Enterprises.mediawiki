@@ -1,7 +1,9 @@
 =Description=
 Enterprise (aka Factory) is a joint-stock company. It's shares could be owned (sold, bought) by Countries, Capitalists or Aristocrats. Share's price is determined by demand/supply balance, where supply is amount of shares owners willing to sell, and demand is amount of shares potential owners willing to buy. If DSB > 1 than price goes up by X% per turn. If DSB < 1 price goes down by X% per turn. Initial price is stock capital (sum of all investments in enterprise).
 
-Money source: sold products + government subsidies + extra payment from investor for completing building/upgrading + investor payment for reopening.
+Some enterprises not available from beginning and require inventions. If built by foreign investors then foreign inventions applied.
+
+Money source: sold products + government subsidies (if turned on) + extra payments from investor for completing building/upgrading + investor payments for reopening.
 
 =Types=
 ==Resource gathering enterprises==
