@@ -29,37 +29,3 @@ Features:
 *Can't subsidize factories
 *Gives production 50% bonus
 *Can't build/destroy or manage any enterprises
-=Production bonuses=
-(Actual for v0.16.0)
-
-new Modifier(Invention.SteamPowerInvented, 0.25f),
-
-new Modifier(Invention.CombustionEngineInvented, 0.25f),
-
-new Modifier(Economy.isStateCapitlism,  0.10f),
-
-new Modifier(Economy.isInterventionism,  0.30f),
-
-new Modifier(Economy.isLF, 0.50f),
-
-new Modifier(Economy.isPlanned, -0.10f),
-
-modifierInventedMiningAndIsShaft =0.5,
-
-modifierHasResourceInProvince 0.2,
-
-modifierLevelBonus 0.01 for each level,
-
-modifierBelongsToCountry -0.2,
-
-modifierIsSubsidised -0.1,
-
-("Capital of Polis", 0.50f),
-
-(Mod.recentlyConquered),  -0.20f),
-
-new Modifier(Government.isTribal,  -1.0f),
-
-new Modifier(Government.isDespotism, -0.30f) 
-
-For example, if economy is Laissez Faire and Steam Power Invented than production bonus will be 75% to basic production
