@@ -5,34 +5,36 @@ If pop fulfilled needs for less than 30% than he start to looking for better lif
 If some pop fulfilled needs for more than 40% he can improve his social status, for example Tribesmen promotes to Aristocrat. But that happen only if Aristocrats have higher consumption level and job available (for employable classes).
 
 =Classes (Types)=
-==Tribesmen==
-Tribesmen are wild creatures living natural economy herding [[Products#Cattle|Cattle]]. Money income - non, they don't trade paying taxes with Cattle. 
-Tribesmen promote to Aristocrats and demote to Workers and Soldiers.
 
-==Aristocrats==
+==Rich strata==
+===Aristocrats===
 Aristocrats are conservative class who invest in local resource production and exploit farmers. Their favorite government is Monarchy. Aristocrats don't pay taxes with Monarchy government.
 Money income: resource enterprises income + farmers dues(*) + pillaging(*) + bank interest(*) + loans + share sales.
 Aristocrats can't promote any higher but demote to Farmers, Tribesmen and Soldiers.
 
-==Capitalists==
+===Capitalists===
 Capitalists now can invest in 4  ways: building new enterprise, expanding existing enterprise, reopening a bankrupt and buying shares of an enterprise. They can invest in own province, in own country and in foreign countries where it's permitted.
 Money income: dividends from enterprises + bank interest(*) + loans + share sales.
 Capitalists can't promote any higher but demote to Farmers, Artisans and Soldiers.
 
-
-==Farmers==
-Produce grain. Money income: grain sells + unemployment subsidies on overpopulation(?).
-Farmers promote to Aristocrats and Capitalists and demote to Workers, Tribesmen and Soldiers.
-
-==Artisans==
+===Artisans===
 Money income: own production sells.
 Artisans promote to Capitalists and demote to Workers and Soldiers.
 
-==Soldiers==
+==Poor strata==
+===Farmers===
+Produce grain. Money income: grain sells + unemployment subsidies on overpopulation(?).
+Farmers promote to Aristocrats and Capitalists and demote to Workers, Tribesmen and Soldiers.
+
+===Tribesmen===
+Tribesmen are wild creatures living natural economy herding [[Products#Cattle|Cattle]]. Money income - non, they don't trade paying taxes with Cattle. 
+Tribesmen promote to Aristocrats and demote to Workers and Soldiers.
+
+===Soldiers===
 Money income: only government salary.
 Soldiers promote to Aristocrats, Artisans, Farmers and demote to Workers and Tribesmen.
 
-==Workers==
+===Workers===
 Money income: salary + unemployment subsidies.
 Workers promote to Artisans, Farmers and demote to Soldiers and Tribesmen.
 
