@@ -12,7 +12,7 @@ Doesn't allows foreign investments, and can't do foreign investments itself.
 Market plays minimal role, salary paid in natural products. Poor strata pays corvee. Not implemented yet.
 
 =State capitalism=
-Government can build and manage enterprises, but free market and capitalists are functional. Tax limit is not less than 20%. Allows foreign investments.
+Government can build and manage enterprises, but free market and capitalists are functional. Tax limit is not less than 20%. Doesn't allow foreign investments.
 
 =Limited interventionism=
 Limited interventionism is intermediate economic type between State capitalism and Laissez faire. Government can intervene in enterprise management but can't build and nationalize enterprises.
