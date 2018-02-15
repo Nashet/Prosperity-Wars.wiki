@@ -1,8 +1,12 @@
 =Description=
 Population in game represented as a set of separate units (aka pops) with it's own attributes such as culture, type (class, like Tribesmen or Capitalists), money amount and so on. Each pop lives his own life producing things, consuming thing, voting for desired reforms. Pops have needs - some products they need consume to survive and enjoy life. Needs splitted in three categories: life needs (pop will starve without it), everyday needs and luxury needs (luxury needs aren't limited implementing people's endless needs). Pops buy cheap products first. Pops wouldn't buy luxury products if everyday nor life needs aren't fulfilled. Each time pop receive payment he pays income tax basing on country tax level. Pop pays income tax to income source country. If income source is product market than pop pays tax to pop's country.
+
 =Seeking for better life=
 If pop fulfilled needs for less than 30% than he start to looking for better life. It could be: emigration, migration inside country or demoting to a lower class. Or he can just starve to death. Pop select way of life basing on highest average consumption level for every option.
 If some pop fulfilled needs for more than 40% he can improve his social status, for example Tribesmen promotes to Aristocrat. But that happen only if Aristocrats have higher consumption level and job available (for employable classes).
+
+=Education=
+Population can increase Education consuming special product called [[Products#Education|Education]]. Education increases population production efficiency. Plus hireable population like [[Population#Workers|Workers]] will be hired in "better educated - first" order. Workforce education has bigger influence on processing [[Enterprises]], smaller - on resource gathering enterprises and significantly big influence on efficiency of [[Enterprises#University|University]]. Also, employees can improve education just by working on processing factories (though there is some cap, so Universities are still needed). Education level may drop down if pop stopped learning. If you want to build government education system you may nationalize or subsidize universities. Though, since currently there is only one (common) market in game now, your education subsidies could be consumed by  foreign citizens. Education growth rate isn't linear, to achieve higher level pop should consume more education;
 
 =Classes (Types)=
 
@@ -46,3 +50,4 @@ Bureaucrats
 maybe slaves
 
 *- not implemented
+Actual for version 0.18.0
