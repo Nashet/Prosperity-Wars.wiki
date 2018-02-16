@@ -28,7 +28,11 @@ Tobacco farm
 Oil rig
 
 Rubber plantation
+
 ==Processing enterprises==
+University
+Produces [[Population#Education|Education]], requires University invention.
+
 Barnyard
 
 Furniture factory
