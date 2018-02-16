@@ -30,8 +30,8 @@ Oil rig
 Rubber plantation
 
 ==Processing enterprises==
-University
-Produces [[Population#Education|Education]], requires University invention.
+===University===
+Produces [[Population#Education|education]], requires University invention.
 
 Barnyard
 
