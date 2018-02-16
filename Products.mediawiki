@@ -44,3 +44,5 @@ Used for some factory expansion
 ==Clothes==
 ==Liquor==
 ==Electronics==
+==Education==
+Population can rise [[Population#Education|Education]] consuming this product. Produced at [[Enterprises#Universities|Universities]].
