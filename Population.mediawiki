@@ -32,13 +32,15 @@ Farmers promote to Aristocrats and Capitalists and demote to Workers, Tribesmen 
 
 ===Tribesmen===
 Tribesmen are wild creatures living natural economy herding [[Products#Cattle|Cattle]]. Money income - non, they don't trade paying taxes with Cattle. 
-Tribesmen promote to Aristocrats and demote to Workers and Soldiers.
+Tribesmen promote to Aristocrats and demote to Workers, Farmers and Soldiers.
 
 ===Soldiers===
+Needs Professional Army invented. 
 Money income: only government salary.
 Soldiers promote to Aristocrats, Artisans, Farmers and demote to Workers and Tribesmen.
 
 ===Workers===
+That's the only class which can be hired to work on [[Enterprises]] gaining some salary.
 Money income: salary + unemployment subsidies.
 Workers promote to Artisans, Farmers and demote to Soldiers and Tribesmen.
 
