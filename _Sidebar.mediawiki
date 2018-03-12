@@ -5,3 +5,4 @@ Links
 * [https://github.com/Nashet/EconomicSimulation Github]
 * [https://waffle.io/Nashet/EconomicSimulation Issue tracker]
 * [https://www.patreon.com/economicsimulation Support on Patreon]
+* [https://twitter.com/Nashet18 Follow on twitter]
