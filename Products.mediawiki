@@ -45,4 +45,4 @@ Used for some factory expansion
 ==Liquor==
 ==Electronics==
 ==Education==
-Population can rise [[Population#Education|Education]] consuming this product. Produced at [[Enterprises#Universities|Universities]]. Can't be stored.
+Population can rise [[Population#Education|Education]] consuming this product. Produced at [[Enterprises#Universities|Universities]]. Can't be stored. Also average education impacts tech points gain.
