@@ -1,5 +1,6 @@
 =Substitute products=
-That was removed due to bugs and lags
+That was removed due to bugs and lags.
+
 Substitute products are kinda abstract products which could be replaced by other products. For example, Clothes are made from Fibers. That mean that Clothes could be made from Cotton or from Wool. Substitute products have same qualities -  1 Oil burns as same as 1 Wood. But you can image that Oil is measured in different units like barrels vs tons.
 ==Fuel==
 ===Oil===
